@@ -253,7 +253,24 @@
     "acumulou": false,
     "proximoConcurso": 3841,
     "dataProximoConcurso": "29/11/2026",
-    "localGanhadores": [],
+    "localGanhadores": [
+      {
+        "ganhadores": 1,
+        "municipio": "CANAL ELETRONICO",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "--"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "GASPAR",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "SC"
+      }
+    ],
     "valorArrecadado": 41221810.0,
     "valorAcumuladoConcurso_0_5": 0.0,
     "valorAcumuladoConcursoEspecial": 28201478.2,
@@ -427,7 +444,56 @@
     "acumulou": false,
     "proximoConcurso": 3839,
     "dataProximoConcurso": "26/11/2026",
-    "localGanhadores": [],
+    "localGanhadores": [
+      {
+        "ganhadores": 1,
+        "municipio": "CANAL ELETRONICO",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "--"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "GOIANIA",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "GO"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "MONTE CARMELO",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "MG"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "RECIFE",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "PE"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "LARANJEIRAS DO SUL",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "PR"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "TORRES",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "RS"
+      }
+    ],
     "valorArrecadado": 19080796.0,
     "valorAcumuladoConcurso_0_5": 2228031.99,
     "valorAcumuladoConcursoEspecial": 27101844.21,
@@ -514,7 +580,16 @@
     "acumulou": false,
     "proximoConcurso": 3838,
     "dataProximoConcurso": "25/11/2026",
-    "localGanhadores": [],
+    "localGanhadores": [
+      {
+        "ganhadores": 1,
+        "municipio": "BURITI ALEGRE",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "GO"
+      }
+    ],
     "valorArrecadado": 31325889.0,
     "valorAcumuladoConcurso_0_5": 2030074.41,
     "valorAcumuladoConcursoEspecial": 26804907.82,
@@ -688,7 +763,24 @@
     "acumulou": false,
     "proximoConcurso": 3836,
     "dataProximoConcurso": "23/11/2026",
-    "localGanhadores": [],
+    "localGanhadores": [
+      {
+        "ganhadores": 1,
+        "municipio": "CANAL ELETRONICO",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "--"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "SAO ROQUE",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "SP"
+      }
+    ],
     "valorArrecadado": 22502431.0,
     "valorAcumuladoConcurso_0_5": 1424363.28,
     "valorAcumuladoConcursoEspecial": 25896341.1,
@@ -775,7 +867,40 @@
     "acumulou": false,
     "proximoConcurso": 3835,
     "dataProximoConcurso": "22/11/2026",
-    "localGanhadores": [],
+    "localGanhadores": [
+      {
+        "ganhadores": 5,
+        "municipio": "CANAL ELETRONICO",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "--"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "ITARANTIM",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "BA"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "SAO CAETANO DO SUL",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "SP"
+      },
+      {
+        "ganhadores": 1,
+        "municipio": "SAO PAULO",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "SP"
+      }
+    ],
     "valorArrecadado": 19935559.0,
     "valorAcumuladoConcurso_0_5": 1111764.95,
     "valorAcumuladoConcursoEspecial": 25427443.58,
@@ -862,7 +987,16 @@
     "acumulou": false,
     "proximoConcurso": 3834,
     "dataProximoConcurso": "19/11/2026",
-    "localGanhadores": [],
+    "localGanhadores": [
+      {
+        "ganhadores": 1,
+        "municipio": "ARAUCARIA",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "PR"
+      }
+    ],
     "valorArrecadado": 32414931.5,
     "valorAcumuladoConcurso_0_5": 896282.74,
     "valorAcumuladoConcursoEspecial": 25104220.25,
@@ -1036,7 +1170,16 @@
     "acumulou": false,
     "proximoConcurso": 3832,
     "dataProximoConcurso": "17/11/2026",
-    "localGanhadores": [],
+    "localGanhadores": [
+      {
+        "ganhadores": 2,
+        "municipio": "CANAL ELETRONICO",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "--"
+      }
+    ],
     "valorArrecadado": 19631139.5,
     "valorAcumuladoConcurso_0_5": 224559.16,
     "valorAcumuladoConcursoEspecial": 24096634.87,
