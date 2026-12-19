@@ -1,6 +1,102 @@
 [
   {
     "loteria": "lotofacil",
+    "concurso": 3858,
+    "data": "18/12/2026",
+    "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
+    "concursoEspecial": true,
+    "dezenasOrdemSorteio": [
+      "02",
+      "05",
+      "06",
+      "09",
+      "11",
+      "12",
+      "13",
+      "16",
+      "17",
+      "18",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "dezenas": [
+      "02",
+      "05",
+      "06",
+      "09",
+      "11",
+      "12",
+      "13",
+      "16",
+      "17",
+      "18",
+      "21",
+      "22",
+      "23",
+      "24",
+      "25"
+    ],
+    "trevos": [],
+    "timeCoracao": null,
+    "mesSorte": null,
+    "premiacoes": [
+      {
+        "descricao": "15 acertos",
+        "faixa": 1,
+        "ganhadores": 2,
+        "valorPremio": 826178.56
+      },
+      {
+        "descricao": "14 acertos",
+        "faixa": 2,
+        "ganhadores": 212,
+        "valorPremio": 2334.64
+      },
+      {
+        "descricao": "13 acertos",
+        "faixa": 3,
+        "ganhadores": 7174,
+        "valorPremio": 35.0
+      },
+      {
+        "descricao": "12 acertos",
+        "faixa": 4,
+        "ganhadores": 88689,
+        "valorPremio": 14.0
+      },
+      {
+        "descricao": "11 acertos",
+        "faixa": 5,
+        "ganhadores": 512338,
+        "valorPremio": 7.0
+      }
+    ],
+    "estadosPremiados": [],
+    "observacao": "",
+    "acumulou": false,
+    "proximoConcurso": 3859,
+    "dataProximoConcurso": "19/12/2026",
+    "localGanhadores": [
+      {
+        "ganhadores": 2,
+        "municipio": "GAUCHA DO NORTE",
+        "nomeFatansiaUL": "",
+        "serie": "",
+        "posicao": 1,
+        "uf": "MT"
+      }
+    ],
+    "valorArrecadado": 21320481.0,
+    "valorAcumuladoConcurso_0_5": 2032361.67,
+    "valorAcumuladoConcursoEspecial": 35883632.61,
+    "valorAcumuladoProximoConcurso": 0.0,
+    "valorEstimadoProximoConcurso": 2000000.0
+  },
+  {
+    "loteria": "lotofacil",
     "concurso": 3857,
     "data": "17/12/2026",
     "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
@@ -1394,102 +1490,6 @@
     "valorArrecadado": 20323674.0,
     "valorAcumuladoConcurso_0_5": 1019422.8,
     "valorAcumuladoConcursoEspecial": 29730612.43,
-    "valorAcumuladoProximoConcurso": 0.0,
-    "valorEstimadoProximoConcurso": 2000000.0
-  },
-  {
-    "loteria": "lotofacil",
-    "concurso": 3843,
-    "data": "01/12/2026",
-    "local": "ESPAÇO DA SORTE em SÃO PAULO, SP",
-    "concursoEspecial": true,
-    "dezenasOrdemSorteio": [
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08",
-      "09",
-      "10",
-      "11",
-      "13",
-      "16",
-      "21",
-      "24",
-      "25"
-    ],
-    "dezenas": [
-      "02",
-      "03",
-      "04",
-      "05",
-      "06",
-      "07",
-      "08",
-      "09",
-      "10",
-      "11",
-      "13",
-      "16",
-      "21",
-      "24",
-      "25"
-    ],
-    "trevos": [],
-    "timeCoracao": null,
-    "mesSorte": null,
-    "premiacoes": [
-      {
-        "descricao": "15 acertos",
-        "faixa": 1,
-        "ganhadores": 1,
-        "valorPremio": 1847441.62
-      },
-      {
-        "descricao": "14 acertos",
-        "faixa": 2,
-        "ganhadores": 140,
-        "valorPremio": 2766.91
-      },
-      {
-        "descricao": "13 acertos",
-        "faixa": 3,
-        "ganhadores": 5887,
-        "valorPremio": 35.0
-      },
-      {
-        "descricao": "12 acertos",
-        "faixa": 4,
-        "ganhadores": 80878,
-        "valorPremio": 14.0
-      },
-      {
-        "descricao": "11 acertos",
-        "faixa": 5,
-        "ganhadores": 497609,
-        "valorPremio": 7.0
-      }
-    ],
-    "estadosPremiados": [],
-    "observacao": "",
-    "acumulou": false,
-    "proximoConcurso": 3844,
-    "dataProximoConcurso": "02/12/2026",
-    "localGanhadores": [
-      {
-        "ganhadores": 1,
-        "municipio": "SAO PAULO",
-        "nomeFatansiaUL": "",
-        "serie": "",
-        "posicao": 1,
-        "uf": "SP"
-      }
-    ],
-    "valorArrecadado": 20731623.5,
-    "valorAcumuladoConcurso_0_5": 776942.39,
-    "valorAcumuladoConcursoEspecial": 29366891.81,
     "valorAcumuladoProximoConcurso": 0.0,
     "valorEstimadoProximoConcurso": 2000000.0
   }
